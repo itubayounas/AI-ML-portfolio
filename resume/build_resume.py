@@ -21,7 +21,7 @@ CONTACT = {
     "location": "Pakistan (Remote)",
     "linkedin": "linkedin.com/in/tuba-younas",
     "github": "github.com/itubayounas",
-    "portfolio": "",  # filled in after deploying to Vercel
+    "portfolio": "ai-ml-portfolio-chi.vercel.app",
 }
 
 SUMMARY = (
