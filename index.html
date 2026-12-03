@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tuba Younas | AI/ML Engineer</title>
-  <meta name="description" content="Tuba Younas — AI/ML engineer building deployed machine learning apps: computer vision with TensorFlow, explainable ML with SHAP, and full-stack ML products.">
+  <meta name="description" content="Tuba Younas, full-stack AI/ML engineer: LLM-powered apps (Groq, Llama 4, Gemini), AI automation with n8n, deep learning with TensorFlow, explainable ML with SHAP.">
   <meta property="og:title" content="Tuba Younas | AI/ML Engineer">
   <meta property="og:description" content="Deployed ML projects: EuroSAT satellite image classifier, explainable employee attrition prediction, and AcadCare student stress predictor.">
   <meta property="og:type" content="website">
@@ -37,8 +37,8 @@
       <div class="hero-text">
         <p class="hello">Hi, I'm</p>
         <h1>Tuba Younas</h1>
-        <p class="role">I build <span id="typed" class="typed">machine learning models</span><span class="caret" aria-hidden="true"></span></p>
-        <p class="lead">AI/ML engineer and BS Computer Science student at KFUEIT. I take models from notebook to a live product: computer vision with TensorFlow, explainable predictions with SHAP, and full-stack apps people can actually use.</p>
+        <p class="role">I build <span id="typed" class="typed">LLM-powered apps</span><span class="caret" aria-hidden="true"></span></p>
+        <p class="lead">Full-stack AI/ML engineer. I build LLM-powered apps, AI automation workflows and machine learning products end to end, from Python models and prompts to the APIs and interfaces people actually use.</p>
         <div class="cta">
           <a class="btn primary" href="#projects">See my projects</a>
           <a class="btn ghost" href="resume/Tuba_Younas_Resume.pdf" target="_blank" rel="noopener">Download resume</a>
@@ -63,7 +63,7 @@
     </div>
 
     <div class="stats">
-      <div class="stat"><b data-count="5">5</b><span>ML projects, 2 live on Streamlit</span></div>
+      <div class="stat"><b data-count="6">6</b><span>AI/ML projects, 2 live on Streamlit</span></div>
       <div class="stat"><b data-count="90.8" data-dec="1" data-suffix="%">90.8%</b><span>EuroSAT test accuracy</span></div>
       <div class="stat"><b data-count="0.81" data-dec="2">0.81</b><span>ROC AUC, attrition model</span></div>
       <div class="stat"><b data-count="0.77" data-dec="2">0.77</b><span>Recall on employees who leave</span></div>
@@ -101,8 +101,24 @@
       </div>
       <div class="timeline reveal">
         <div class="t-item">
+          <p class="t-date">Dec 2025 – Feb 2026</p>
+          <b>MERN Stack Intern (Remote), U Devs</b>
+          <span>Built features for scalable web applications with the development team, following an agile process.</span>
+        </div>
+        <div class="t-item">
+          <p class="t-date">Aug – Sep 2025</p>
+          <b>AI &amp; Machine Learning Intern, Innoverse</b>
+          <span>6-week internship on real-world machine learning applications.</span>
+        </div>
+        <div class="t-item">
+          <p class="t-date">2025 – Present</p>
+          <b>Freelance Full Stack Developer</b>
+          <span>Design, build and deploy end-to-end web applications, including NexusCore and MedVise.</span>
+        </div>
+        <div class="t-item">
+          <p class="t-date">Training</p>
           <b>MERN Stack Development Program, Cohort 9</b>
-          <span>Node.js and React.js training with graded assignments</span>
+          <span>Node.js and React.js training with graded assignments.</span>
         </div>
       </div>
     </div>
@@ -111,11 +127,36 @@
   <!-- PROJECTS -->
   <section class="band" id="projects">
     <div class="wrap">
-      <h2 class="reveal">Featured machine learning projects</h2>
-      <p class="section-lead reveal">Each one is trained, evaluated and deployed. Open the live demo and try it yourself.</p>
+      <h2 class="reveal">Featured AI projects</h2>
+      <p class="section-lead reveal">LLM apps, full-stack ML and deployed models. Open a live demo and try it yourself.</p>
+
+      <!-- StudyAI -->
+      <article class="project reveal">
+        <div class="p-visual chat" aria-hidden="true">
+          <div class="bubble user"><span>notes.pdf</span>Make me a quiz on chapter 3</div>
+          <div class="bubble ai"><span>Llama 4 · Groq</span>Q1. Which layer of a CNN reduces spatial size?<i>A. Pooling</i><i>B. Dense</i><i>C. Dropout</i></div>
+          <div class="bubble user">Explain why A is right</div>
+          <div class="bubble ai typing"><b></b><b></b><b></b></div>
+        </div>
+        <div class="p-body">
+          <p class="tag">LLM application · Generative AI</p>
+          <h3>StudyAI: LLM-Powered Study Assistant</h3>
+          <p>An AI study companion that turns a student's own PDF, DOCX or pasted notes into quizzes, flashcards and a chat tutor.</p>
+          <ul class="points">
+            <li>Generates quizzes, flashcards and chat answers with <b>Llama 4 Scout through the Groq API</b>.</li>
+            <li>Uses <b>Gemini 2.5 Flash</b> to extract text from uploaded documents as input for generation.</li>
+            <li>Prompts designed to turn study material into multiple-choice questions and flashcards.</li>
+            <li>SM-2 spaced repetition for revision, with user data stored in <b>Firebase Firestore</b>.</li>
+          </ul>
+          <div class="chips"><span>LLM APIs</span><span>Groq</span><span>Llama 4</span><span>Gemini</span><span>Prompt engineering</span><span>React Native</span><span>Firebase</span></div>
+          <div class="p-links">
+            <a class="btn primary" href="https://github.com/itubayounas/StudyNova" target="_blank" rel="noopener">Source code</a>
+          </div>
+        </div>
+      </article>
 
       <!-- EuroSAT -->
-      <article class="project reveal">
+      <article class="project flip reveal">
         <div class="p-visual eurosat" aria-hidden="true">
           <div class="tiles" id="tiles"></div>
           <div class="scan"></div>
@@ -145,7 +186,7 @@
       </article>
 
       <!-- Attrition -->
-      <article class="project flip reveal">
+      <article class="project reveal">
         <div class="p-visual shap" aria-hidden="true">
           <p class="v-title">Why this employee may leave</p>
           <div class="shap-rows">
@@ -182,7 +223,7 @@
       </article>
 
       <!-- AcadCare -->
-      <article class="project reveal">
+      <article class="project flip reveal">
         <div class="p-visual stress" aria-hidden="true">
           <div class="pipeline">
             <div class="node"><b>React</b><span>Survey form</span></div>
@@ -215,11 +256,10 @@
       <h3 class="sub reveal">More AI work</h3>
       <div class="cards">
         <article class="card reveal">
-          <p class="tag">LLM app · Mobile</p>
-          <h4>StudyAI (StudyNova)</h4>
-          <p>AI study assistant that turns uploaded PDFs and DOCX notes into quizzes, flashcards and a chat tutor using an LLM API, with SM-2 spaced repetition for revision.</p>
-          <div class="chips"><span>LLM API</span><span>Prompting</span><span>React Native</span><span>Firebase</span></div>
-          <a class="more" href="https://github.com/itubayounas/StudyNova" target="_blank" rel="noopener">View on GitHub →</a>
+          <p class="tag">AI automation</p>
+          <h4>n8n Automation Hub</h4>
+          <p>Workflow automations built in n8n for app integrations, notifications and API orchestration, connecting services without manual steps.</p>
+          <div class="chips"><span>n8n</span><span>APIs</span><span>Automation</span><span>Workflow design</span></div>
         </article>
         <article class="card reveal">
           <p class="tag">Unsupervised learning</p>
@@ -245,10 +285,10 @@
   <section class="band" id="software">
     <div class="wrap">
       <h2 class="reveal">Software engineering work</h2>
-      <p class="section-lead reveal">Full-stack and mobile projects that taught me how to put a model behind a real product.</p>
+      <p class="section-lead reveal">Full-stack and mobile projects that taught me how to put a model behind a real product. See more in my <a href="https://tuba-younas.vercel.app/" target="_blank" rel="noopener">web &amp; mobile developer portfolio</a>.</p>
       <div class="cards three">
-        <article class="card reveal"><p class="tag">MERN</p><h4>MedVise</h4><p>Healthcare hub for doctor–patient appointments, with secure login, mental health tracking and an admin panel for verifying professionals.</p><a class="more" href="https://github.com/itubayounas/MedVise" target="_blank" rel="noopener">GitHub →</a></article>
-        <article class="card reveal"><p class="tag">MERN</p><h4>NexusCore</h4><p>Inventory management with real-time stock tracking, an analytics dashboard, authentication and secure CRUD.</p><a class="more" href="https://github.com/itubayounas/NexusCore-" target="_blank" rel="noopener">GitHub →</a></article>
+        <article class="card reveal"><p class="tag">MERN</p><h4>MedVise</h4><p>Healthcare hub for doctor–patient appointments, with secure JWT login, mental health tracking and an admin panel for verifying professionals.</p><div class="card-links"><a class="more" href="https://med-vise-frontened.vercel.app/" target="_blank" rel="noopener">Live →</a><a class="more" href="https://github.com/itubayounas/MedVise" target="_blank" rel="noopener">GitHub →</a></div></article>
+        <article class="card reveal"><p class="tag">MERN</p><h4>NexusCore</h4><p>Inventory management with real-time stock tracking, an analytics dashboard, authentication and secure CRUD.</p><div class="card-links"><a class="more" href="https://nexus-core-frontened.vercel.app/" target="_blank" rel="noopener">Live →</a><a class="more" href="https://github.com/itubayounas/NexusCore-" target="_blank" rel="noopener">GitHub →</a></div></article>
         <article class="card reveal"><p class="tag">Flutter · Firebase</p><h4>MessEase</h4><p>Mess management app built with Flutter and Firebase for students and hostel staff.</p><a class="more" href="https://github.com/itubayounas/MessEase" target="_blank" rel="noopener">GitHub →</a></article>
       </div>
     </div>

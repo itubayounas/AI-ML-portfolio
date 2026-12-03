@@ -13,129 +13,141 @@ from docx.shared import Pt, Inches, RGBColor
 
 OUT = Path(__file__).parent
 NAME = "Tuba Younas"
-TITLE = "AI/ML Engineer | Machine Learning & Deep Learning"
+TITLE = "AI/ML Engineer | LLM Applications, AI Automation & Full-Stack ML"
 
 CONTACT = {
     "email": "tubayounas205@gmail.com",
-    "phone": "",      # add your phone, e.g. +92 300 0000000
-    "location": "Rahim Yar Khan, Pakistan",
+    "phone": "+92 325 1195199",
+    "location": "Pakistan (Remote)",
     "linkedin": "linkedin.com/in/tuba-younas",
     "github": "github.com/itubayounas",
-    "portfolio": "",  # add your Vercel link after deploying
+    "portfolio": "",  # filled in after deploying to Vercel
 }
 
 SUMMARY = (
-    "AI/ML engineer and BS Computer Science student who builds and deploys end-to-end machine "
-    "learning applications, with a completed AI & ML internship at Innoverse. Experienced in deep learning for computer vision (TensorFlow, Keras, "
-    "CNNs, transfer learning), classical ML with scikit-learn, explainable AI with SHAP, and "
-    "shipping models as live Streamlit and full-stack web apps. Reached about 91% test accuracy "
-    "on EuroSAT satellite imagery and 0.81 ROC AUC with 0.77 recall on employee attrition prediction."
+    "Full-stack AI/ML engineer who builds and ships AI-powered products end to end in Python and "
+    "JavaScript. Hands-on with LLM integration (Llama 4 via Groq API, Gemini 2.5 Flash) and prompt "
+    "engineering, AI automation workflows with n8n, machine learning and deep learning (scikit-learn, "
+    "TensorFlow, SHAP), and production web apps with REST APIs, React and Node.js. Completed an AI & ML "
+    "internship at Innoverse and a MERN Stack internship at U Devs. Deployed ML apps reaching about 91% "
+    "accuracy on satellite image classification and 0.81 ROC AUC on attrition prediction."
 )
 
 SKILLS = [
-    ("Machine Learning", "Supervised learning, Classification, Logistic Regression, Random Forest, "
-     "K-Means, Agglomerative Clustering, DBSCAN, Class imbalance handling, Model evaluation "
-     "(Accuracy, Precision, Recall, F1, ROC AUC, Silhouette score)"),
-    ("Deep Learning & Computer Vision", "TensorFlow, Keras, Convolutional Neural Networks (CNN), "
-     "Transfer learning, Fine-tuning, MobileNetV2, Image preprocessing, Data augmentation"),
-    ("Explainable & Applied AI", "SHAP, Feature importance, LLM API integration, Prompt design"),
-    ("Data Science", "Python, Pandas, NumPy, scikit-learn, Feature engineering, One-hot and label "
-     "encoding, Feature scaling, Matplotlib, Seaborn, Jupyter Notebook, Google Colab"),
-    ("Deployment & Tools", "Streamlit, Streamlit Community Cloud, Model serialization (joblib, Keras), "
-     "REST APIs, Git, GitHub, Virtual environments"),
-    ("Software Engineering", "JavaScript, React, Node.js, Express, MongoDB (MERN), React Native, "
-     "Flutter, Firebase, Tailwind CSS"),
+    ("LLMs & Generative AI", "LLM API integration (Groq, Llama 4, Google Gemini 2.5 Flash), Prompt engineering, "
+     "Document text extraction (PDF, DOCX), AI chat assistants"),
+    ("AI Automation", "n8n workflow automation, API orchestration, Third-party integrations, Automated notifications"),
+    ("Programming & APIs", "Python, JavaScript, REST API design, Node.js, Express.js, Model serving behind APIs, JSON"),
+    ("Machine Learning", "scikit-learn, Logistic Regression, Random Forest, Clustering (K-Means, DBSCAN), "
+     "Class imbalance handling, Model evaluation (Precision, Recall, F1, ROC AUC), Explainable AI (SHAP)"),
+    ("Deep Learning", "TensorFlow, Keras, CNNs, Transfer learning, Fine-tuning (MobileNetV2), Image preprocessing"),
+    ("Data", "Pandas, NumPy, Feature engineering, Encoding and scaling, Matplotlib, Seaborn, Jupyter, Google Colab"),
+    ("Full Stack & Deployment", "React, React Native (Expo), MongoDB, Firebase/Firestore, JWT authentication, "
+     "Tailwind CSS, Streamlit, Vercel, Streamlit Community Cloud, Git, GitHub"),
+    ("Currently learning", "RAG pipelines, Embeddings, Vector databases, AI agents, FastAPI"),
 ]
 
 EXPERIENCE = [
     {
+        "role": "MERN Stack Intern (Remote)",
+        "org": "U Devs",
+        "dates": "Dec 2025 - Feb 2026",
+        "bullets": [
+            "Built features for scalable web applications with the development team using MongoDB, Express, React and Node.js.",
+            "Worked in an agile process with regular team meetings, contributing production-grade features remotely.",
+        ],
+    },
+    {
         "role": "Artificial Intelligence & Machine Learning Intern",
         "org": "Innoverse",
-        "dates": "Aug 2025 - Sep 2025 (6 weeks)",
+        "dates": "Aug 2025 - Sep 2025",
         "bullets": [
-            "Completed a 6-week AI and machine learning internship focused on real-world ML applications.",
-            "Applied data preprocessing, model training and evaluation techniques to practical problems, "
+            "Completed a 6-week AI and machine learning internship focused on real-world ML applications, "
             "recognised for strong analytical, technical and problem-solving skills.",
+        ],
+    },
+    {
+        "role": "Freelance Full Stack Developer",
+        "org": "Self-employed",
+        "dates": "2025 - Present",
+        "bullets": [
+            "Design, build and deploy end-to-end web applications, including NexusCore (inventory management) "
+            "and MedVise (healthcare appointments), live on Vercel.",
         ],
     },
 ]
 
 PROJECTS = [
     {
-        "name": "EuroSAT Land Cover Classifier",
-        "stack": "Python, TensorFlow, Keras, MobileNetV2, NumPy, Streamlit",
-        "links": "eurosat-classifier-1799.streamlit.app | github.com/itubayounas/EuroSAT-Classifier",
-        "bullets": [
-            "Built a deep learning model that classifies Sentinel-2 satellite images into 10 land-cover "
-            "classes using the 27,000-image EuroSAT dataset.",
-            "Improved test accuracy from 85% with a custom CNN baseline to about 91% using transfer "
-            "learning and fine-tuning of MobileNetV2.",
-            "Embedded preprocessing (rescaling) in the Keras model to keep training and inference consistent.",
-            "Deployed a Streamlit web app showing the predicted class, confidence, top-3 predictions and "
-            "per-class probabilities.",
-        ],
-    },
-    {
-        "name": "Employee Attrition Prediction System",
-        "stack": "Python, scikit-learn, SHAP, Pandas, Matplotlib, Streamlit",
-        "links": "employee-attrition-prediction-system1799.streamlit.app | github.com/itubayounas/Employee_Attrition_Prediction",
-        "bullets": [
-            "Developed a class-balanced Logistic Regression model on the IBM HR dataset (1,470 employees, "
-            "34 features) to predict employee attrition.",
-            "Prioritized recall for the minority class, achieving 0.77 recall, 0.81 ROC AUC and 75.2% "
-            "accuracy on a 20% holdout set.",
-            "Integrated SHAP explanations (bar and waterfall plots) to show the top factors behind each prediction.",
-            "Converted top risk drivers into targeted HR retention recommendations with a downloadable report.",
-        ],
-    },
-    {
-        "name": "AcadCare: Student Stress Predictor",
-        "stack": "Python, scikit-learn, Pandas, React, Node.js, Express, Tailwind CSS",
-        "links": "github.com/itubayounas/Student_Stress_Predictor",
-        "bullets": [
-            "Built a machine learning web app that predicts student academic stress as low, medium or high "
-            "from survey responses.",
-            "Preprocessed survey data with one-hot encoding and moved from Logistic Regression to a "
-            "Random Forest classifier with a saved preprocessing pipeline.",
-            "Integrated the Python model with a React front end through a Node.js/Express REST API returning JSON.",
-        ],
-    },
-    {
-        "name": "StudyAI: AI-Powered Study Assistant",
-        "stack": "LLM API, React Native, Expo, Firebase",
+        "name": "StudyAI: LLM-Powered Study Assistant",
+        "stack": "Groq API (Llama 4 Scout), Gemini 2.5 Flash, Prompt engineering, React Native, Firebase",
         "links": "github.com/itubayounas/StudyNova",
         "bullets": [
-            "Integrated a large language model API to generate quizzes, flashcards and chat answers from "
-            "uploaded PDF and DOCX study material.",
-            "Implemented SM-2 spaced repetition for flashcard revision and stored user data in Firebase Firestore.",
+            "Built an AI study assistant that turns uploaded PDF, DOCX and text notes into quizzes, flashcards "
+            "and a conversational tutor using Llama 4 Scout through the Groq API.",
+            "Used Gemini 2.5 Flash to extract text from uploaded documents as input for LLM generation.",
+            "Designed prompts that generate multiple-choice quizzes and flashcards from study material, "
+            "and added SM-2 spaced repetition for revision.",
+            "Stored user data and sessions in Firebase Firestore; built Android releases with Expo EAS.",
         ],
     },
     {
-        "name": "Iris Clustering Analysis",
-        "stack": "Python, scikit-learn, Pandas, Seaborn",
-        "links": "github.com/itubayounas/Iris-Clustering-Project",
+        "name": "AcadCare: Full-Stack ML Stress Predictor",
+        "stack": "Python, scikit-learn, Node.js, Express, React, Tailwind CSS",
+        "links": "github.com/itubayounas/Student_Stress_Predictor",
         "bullets": [
-            "Compared K-Means, Agglomerative Clustering and DBSCAN on standardized features; K-Means scored "
-            "best with a silhouette score of 0.55.",
+            "Built a full-stack AI application that predicts student stress (low, medium, high) from survey responses.",
+            "Served a Random Forest model behind a Node.js/Express REST API that runs the Python model and returns JSON to a React front end.",
+            "Preprocessed survey data with one-hot encoding and a saved preprocessing pipeline; validated inputs against model features.",
+        ],
+    },
+    {
+        "name": "Employee Attrition Prediction System (Explainable AI)",
+        "stack": "Python, scikit-learn, SHAP, Pandas, Streamlit",
+        "links": "employee-attrition-prediction-system1799.streamlit.app | github.com/itubayounas/Employee_Attrition_Prediction",
+        "bullets": [
+            "Trained a class-balanced Logistic Regression on the IBM HR dataset (1,470 employees, 34 features).",
+            "Optimized for recall on leavers: 0.77 recall, 0.81 ROC AUC and 75.2% accuracy on a 20% holdout set.",
+            "Added SHAP explanations per prediction and turned top risk drivers into automated retention recommendations and a downloadable report.",
+        ],
+    },
+    {
+        "name": "EuroSAT Land Cover Classifier (Deep Learning)",
+        "stack": "Python, TensorFlow, Keras, MobileNetV2, Streamlit",
+        "links": "eurosat-classifier-1799.streamlit.app | github.com/itubayounas/EuroSAT-Classifier",
+        "bullets": [
+            "Classified Sentinel-2 satellite images into 10 land-cover classes (27,000-image EuroSAT dataset).",
+            "Improved test accuracy from 85% (custom CNN) to about 91% with transfer learning and fine-tuning of MobileNetV2.",
+            "Deployed to production as a Streamlit web app with confidence scores and top-3 predictions.",
+        ],
+    },
+    {
+        "name": "n8n Automation Hub",
+        "stack": "n8n, REST APIs, Workflow design",
+        "links": "",
+        "bullets": [
+            "Built workflow automations in n8n for app integrations, notifications and API orchestration.",
         ],
     },
 ]
 
 OTHER = [
-    "MedVise: MERN healthcare platform for doctor-patient appointments with secure login and admin verification.",
-    "NexusCore: MERN inventory management app with real-time stock tracking and an analytics dashboard.",
-    "MessEase: Mess management mobile app built with Flutter and Firebase.",
+    "NexusCore: MERN inventory platform with authentication and analytics dashboards (nexus-core-frontened.vercel.app).",
+    "MedVise: MERN healthcare app with JWT login and appointment flow (med-vise-frontened.vercel.app).",
+    "Iris Clustering: compared K-Means, Agglomerative and DBSCAN; best silhouette score 0.55.",
 ]
 
 EDUCATION = {
     "degree": "Bachelor of Science in Computer Science",
     "school": "Khawaja Fareed University of Engineering and Information Technology (KFUEIT), Rahim Yar Khan",
     "dates": "",  # e.g. "2022 - 2026"
+    "honors": "Two academic excellence certificates awarded by KFUEIT",
 }
 
 TRAINING = [
     "AI & Machine Learning Internship Certificate, Innoverse (Sep 2025)",
     "Artificial Intelligence & Machine Learning Course (4 weeks), Skillify (Sep 2025)",
+    "MERN Stack Internship, U Devs (Dec 2025 - Feb 2026)",
     "MERN Stack Development Program (Cohort 9): Node.js and React.js",
 ]
 
@@ -218,11 +230,12 @@ def build_docx():
         p.paragraph_format.space_after = Pt(0)
         p.add_run(pr["name"]).bold = True
         p.add_run(" | " + pr["stack"]).italic = True
-        para(pr["links"], size=9.5, after=1)
+        if pr["links"]:
+            para(pr["links"], size=9.5, after=1)
         for b in pr["bullets"]:
             bullet(b)
 
-    heading("Additional Software Projects")
+    heading("Additional Projects")
     for o in OTHER:
         bullet(o)
 
@@ -233,6 +246,8 @@ def build_docx():
     if EDUCATION["dates"]:
         p.add_run(" | " + EDUCATION["dates"])
     para(EDUCATION["school"])
+    if EDUCATION.get("honors"):
+        bullet(EDUCATION["honors"])
 
     heading("Certifications & Training")
     for t in TRAINING:
@@ -247,7 +262,8 @@ def build_html():
     skills = "".join(f"<p><b>{e(l)}:</b> {e(i)}</p>" for l, i in SKILLS)
     projects = "".join(
         f"<div class='pr'><p><b>{e(p['name'])}</b> | <i>{e(p['stack'])}</i></p>"
-        f"<p class='lk'>{e(p['links'])}</p><ul>{''.join(f'<li>{e(b)}</li>' for b in p['bullets'])}</ul></div>"
+        + (f"<p class='lk'>{e(p['links'])}</p>" if p["links"] else "")
+        + f"<ul>{''.join(f'<li>{e(b)}</li>' for b in p['bullets'])}</ul></div>"
         for p in PROJECTS
     )
     experience = "".join(
@@ -258,6 +274,7 @@ def build_html():
     other = "".join(f"<li>{e(o)}</li>" for o in OTHER)
     training = "".join(f"<li>{e(t)}</li>" for t in TRAINING)
     dates = f" | {e(EDUCATION['dates'])}" if EDUCATION["dates"] else ""
+    honors = f"<ul><li>{e(EDUCATION['honors'])}</li></ul>" if EDUCATION.get("honors") else ""
     page = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>{e(NAME)} Resume</title>
 <style>
 @page {{ size: A4; margin: 14mm 16mm; }}
@@ -277,8 +294,8 @@ li {{ margin-bottom: 1px; }}
 <h2>Technical Skills</h2>{skills}
 <h2>Experience</h2>{experience}
 <h2>Projects</h2>{projects}
-<h2>Additional Software Projects</h2><ul>{other}</ul>
-<h2>Education</h2><p><b>{e(EDUCATION['degree'])}</b>{dates}</p><p>{e(EDUCATION['school'])}</p>
+<h2>Additional Projects</h2><ul>{other}</ul>
+<h2>Education</h2><p><b>{e(EDUCATION['degree'])}</b>{dates}</p><p>{e(EDUCATION['school'])}</p>{honors}
 <h2>Certifications &amp; Training</h2><ul>{training}</ul>
 </body></html>"""
     (OUT / "resume.html").write_text(page, encoding="utf-8")
