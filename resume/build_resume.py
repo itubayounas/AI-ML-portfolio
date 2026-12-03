@@ -16,10 +16,10 @@ NAME = "Tuba Younas"
 TITLE = "AI/ML Engineer | Machine Learning & Deep Learning"
 
 CONTACT = {
-    "email": "",      # add your email, e.g. name@gmail.com
+    "email": "tubayounas205@gmail.com",
     "phone": "",      # add your phone, e.g. +92 300 0000000
     "location": "Rahim Yar Khan, Pakistan",
-    "linkedin": "",   # e.g. linkedin.com/in/your-name
+    "linkedin": "linkedin.com/in/tuba-younas",
     "github": "github.com/itubayounas",
     "portfolio": "",  # add your Vercel link after deploying
 }

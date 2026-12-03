@@ -1,7 +1,7 @@
 // ===== Edit your contact details here =====
 const CONFIG = {
-  email: "",      // e.g. "name@gmail.com"
-  linkedin: "",   // e.g. "https://www.linkedin.com/in/your-name"
+  email: "tubayounas205@gmail.com",
+  linkedin: "https://www.linkedin.com/in/tuba-younas/",
 };
 
 const SKILLS = [
