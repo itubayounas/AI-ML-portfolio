@@ -132,11 +132,14 @@
 
       <!-- StudyAI -->
       <article class="project reveal">
-        <div class="p-visual chat" aria-hidden="true">
-          <div class="bubble user"><span>notes.pdf</span>Make me a quiz on chapter 3</div>
-          <div class="bubble ai"><span>Llama 4 · Groq</span>Q1. Which layer of a CNN reduces spatial size?<i>A. Pooling</i><i>B. Dense</i><i>C. Dropout</i></div>
-          <div class="bubble user">Explain why A is right</div>
-          <div class="bubble ai typing"><b></b><b></b><b></b></div>
+        <div class="p-visual phone-stage">
+          <div class="phone"><img src="projects/studyai.png" alt="Screenshot of the StudyAI app: Web Technologies notes uploaded and text extracted, 965 words" loading="lazy" width="165" height="367"></div>
+          <div class="phone-notes" aria-hidden="true">
+            <p><b>Upload</b>PDF, DOCX or photo of notes</p>
+            <p><b>Extract</b>Gemini 2.5 Flash reads the text</p>
+            <p><b>Generate</b>Llama 4 via Groq makes quizzes, flashcards and chat answers</p>
+          </div>
+          <p class="live-tag">Real app screenshot</p>
         </div>
         <div class="p-body">
           <p class="tag">LLM application · Generative AI</p>
@@ -155,8 +158,29 @@
         </div>
       </article>
 
-      <!-- EuroSAT -->
+      <!-- n8n AI agent -->
       <article class="project flip reveal">
+        <div class="p-visual shot">
+          <div class="bar"><i></i><i></i><i></i><span>n8n · AI agent workflow</span></div>
+          <img src="projects/n8n-ai-agent.png" alt="Screenshot of the n8n workflow: Webhook to AI Agent with Groq chat model, memory and structured output parser, then a Switch routing to MongoDB insert, find, update and delete, then Respond to Webhook" loading="lazy" width="780" height="372">
+          <p class="live-tag">Real workflow screenshot</p>
+        </div>
+        <div class="p-body">
+          <p class="tag">AI agent · AI automation</p>
+          <h3>AI Agent Database Assistant (n8n)</h3>
+          <p>An AI agent that takes a plain-language request over an API, decides what the user wants, and performs it on a MongoDB database.</p>
+          <ul class="points">
+            <li>A <b>Webhook</b> receives the request and passes it to an <b>n8n AI Agent</b> running a <b>Groq chat model</b> with chat memory.</li>
+            <li>A <b>structured output parser</b> turns the model's answer into a clean, machine-readable action.</li>
+            <li>A <b>Switch</b> node routes each action to <b>insert, find, update or delete</b> documents in MongoDB.</li>
+            <li>The result is returned to the caller through <b>Respond to Webhook</b>, so any app can use it as an API.</li>
+          </ul>
+          <div class="chips"><span>AI agents</span><span>n8n</span><span>Groq LLM</span><span>Agent memory</span><span>Structured output</span><span>MongoDB</span><span>Webhooks</span></div>
+        </div>
+      </article>
+
+      <!-- EuroSAT -->
+      <article class="project reveal">
         <a class="p-visual shot" href="https://eurosat-classifier-1799.streamlit.app/" target="_blank" rel="noopener" aria-label="Open the live EuroSAT app">
           <div class="bar"><i></i><i></i><i></i><span>eurosat-classifier-1799.streamlit.app</span></div>
           <img src="projects/eurosat.png" alt="Screenshot of the live EuroSAT Land Cover Classifier Streamlit app" loading="lazy" width="1400" height="880">
@@ -186,18 +210,12 @@
       </article>
 
       <!-- Attrition -->
-      <article class="project reveal">
-        <div class="p-visual shap" aria-hidden="true">
-          <p class="v-title">Why this employee may leave</p>
-          <div class="shap-rows">
-            <div class="sr up" style="--w:92%"><span>OverTime = Yes</span><i></i></div>
-            <div class="sr up" style="--w:70%"><span>Low job satisfaction</span><i></i></div>
-            <div class="sr up" style="--w:52%"><span>Years since promotion</span><i></i></div>
-            <div class="sr down" style="--w:44%"><span>Stock option level</span><i></i></div>
-            <div class="sr down" style="--w:30%"><span>Total working years</span><i></i></div>
-          </div>
-          <div class="risk"><span>Attrition risk</span><div class="gauge"><i></i></div><b>High</b></div>
-        </div>
+      <article class="project flip reveal">
+        <a class="p-visual shot" href="https://employee-attrition-prediction-system1799.streamlit.app/" target="_blank" rel="noopener" aria-label="Open the live Employee Attrition app">
+          <div class="bar"><i></i><i></i><i></i><span>employee-attrition-prediction-system1799.streamlit.app</span></div>
+          <img src="projects/attrition.png" alt="Screenshot of the live attrition app predicting 91.81% attrition probability with high risk and recommendations" loading="lazy" width="1280" height="592">
+          <p class="live-tag">Live app screenshot</p>
+        </a>
         <div class="p-body">
           <p class="tag">Explainable AI · Classification</p>
           <h3>Employee Attrition Prediction System</h3>
@@ -223,17 +241,16 @@
       </article>
 
       <!-- AcadCare -->
-      <article class="project flip reveal">
-        <div class="p-visual stress" aria-hidden="true">
-          <div class="pipeline">
+      <article class="project reveal">
+        <div class="p-visual shot stack-shot">
+          <div class="bar"><i></i><i></i><i></i><span>AcadCare · React front end</span></div>
+          <img src="projects/acadcare.png" alt="Screenshot of the AcadCare Student Stress Predictor form" loading="lazy" width="404" height="268">
+          <div class="pipeline" aria-hidden="true">
             <div class="node"><b>React</b><span>Survey form</span></div>
             <div class="wire"><i></i></div>
             <div class="node"><b>Express API</b><span>/api/predict</span></div>
             <div class="wire"><i></i></div>
             <div class="node"><b>Python</b><span>Random Forest</span></div>
-          </div>
-          <div class="levels">
-            <span class="lv low">Low</span><span class="lv med on">Medium</span><span class="lv high">High</span>
           </div>
         </div>
         <div class="p-body">
@@ -258,7 +275,7 @@
         <article class="card reveal">
           <p class="tag">AI automation</p>
           <h4>n8n Automation Hub</h4>
-          <p>Workflow automations built in n8n for app integrations, notifications and API orchestration, connecting services without manual steps.</p>
+          <p>More workflow automations in n8n for app integrations, notifications and API orchestration, connecting services without manual steps.</p>
           <div class="chips"><span>n8n</span><span>APIs</span><span>Automation</span><span>Workflow design</span></div>
         </article>
         <article class="card reveal">

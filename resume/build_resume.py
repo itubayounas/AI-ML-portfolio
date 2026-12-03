@@ -27,7 +27,7 @@ CONTACT = {
 SUMMARY = (
     "Full-stack AI/ML engineer who builds and ships AI-powered products end to end in Python and "
     "JavaScript. Hands-on with LLM integration (Llama 4 via Groq API, Gemini 2.5 Flash) and prompt "
-    "engineering, AI automation workflows with n8n, machine learning and deep learning (scikit-learn, "
+    "engineering, AI agents and automation workflows with n8n (agent memory, structured output, MongoDB tools), machine learning and deep learning (scikit-learn, "
     "TensorFlow, SHAP), and production web apps with REST APIs, React and Node.js. Completed an AI & ML "
     "internship at Innoverse and a MERN Stack internship at U Devs. Deployed ML apps reaching about 91% "
     "accuracy on satellite image classification and 0.81 ROC AUC on attrition prediction."
@@ -36,7 +36,8 @@ SUMMARY = (
 SKILLS = [
     ("LLMs & Generative AI", "LLM API integration (Groq, Llama 4, Google Gemini 2.5 Flash), Prompt engineering, "
      "Document text extraction (PDF, DOCX), AI chat assistants"),
-    ("AI Automation", "n8n workflow automation, API orchestration, Third-party integrations, Automated notifications"),
+    ("AI Agents & Automation", "AI agents (n8n AI Agent node), Agent memory, Structured output parsing, Tool/action routing, "
+     "n8n workflow automation, Webhooks, API orchestration, Third-party integrations"),
     ("Programming & APIs", "Python, JavaScript, REST API design, Node.js, Express.js, Model serving behind APIs, JSON"),
     ("Machine Learning", "scikit-learn, Logistic Regression, Random Forest, Clustering (K-Means, DBSCAN), "
      "Class imbalance handling, Model evaluation (Precision, Recall, F1, ROC AUC), Explainable AI (SHAP)"),
@@ -44,7 +45,7 @@ SKILLS = [
     ("Data", "Pandas, NumPy, Feature engineering, Encoding and scaling, Matplotlib, Seaborn, Jupyter, Google Colab"),
     ("Full Stack & Deployment", "React, React Native (Expo), MongoDB, Firebase/Firestore, JWT authentication, "
      "Tailwind CSS, Streamlit, Vercel, Streamlit Community Cloud, Git, GitHub"),
-    ("Currently learning", "RAG pipelines, Embeddings, Vector databases, AI agents, FastAPI"),
+    ("Currently learning", "RAG pipelines, Embeddings, Vector databases, FastAPI"),
 ]
 
 EXPERIENCE = [
@@ -92,6 +93,20 @@ PROJECTS = [
         ],
     },
     {
+        "name": "AI Agent Database Assistant (n8n)",
+        "stack": "n8n AI Agent, Groq LLM, Agent memory, Structured output parser, MongoDB, Webhooks",
+        "links": "",
+        "bullets": [
+            "Built an AI agent that accepts natural-language requests through a webhook API and performs the "
+            "matching database operation.",
+            "Configured an n8n AI Agent with a Groq chat model, conversation memory and a structured output "
+            "parser that converts LLM responses into machine-readable actions.",
+            "Routed parsed actions with a Switch node to insert, find, update or delete documents in MongoDB, "
+            "returning results through Respond to Webhook.",
+            "Built further n8n automations for app integrations, notifications and API orchestration.",
+        ],
+    },
+    {
         "name": "AcadCare: Full-Stack ML Stress Predictor",
         "stack": "Python, scikit-learn, Node.js, Express, React, Tailwind CSS",
         "links": "github.com/itubayounas/Student_Stress_Predictor",
@@ -119,14 +134,6 @@ PROJECTS = [
             "Classified Sentinel-2 satellite images into 10 land-cover classes (27,000-image EuroSAT dataset).",
             "Improved test accuracy from 85% (custom CNN) to about 91% with transfer learning and fine-tuning of MobileNetV2.",
             "Deployed to production as a Streamlit web app with confidence scores and top-3 predictions.",
-        ],
-    },
-    {
-        "name": "n8n Automation Hub",
-        "stack": "n8n, REST APIs, Workflow design",
-        "links": "",
-        "bullets": [
-            "Built workflow automations in n8n for app integrations, notifications and API orchestration.",
         ],
     },
 ]

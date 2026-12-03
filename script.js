@@ -7,16 +7,17 @@ const CONFIG = {
 
 const SKILLS = [
   { icon: "LLM", title: "LLMs & generative AI", items: ["LLM API integration", "Groq API", "Llama 4", "Google Gemini 2.5 Flash", "Prompt engineering", "Document text extraction (PDF, DOCX)", "AI chat assistants"] },
-  { icon: "AUT", title: "AI automation & APIs", items: ["n8n workflow automation", "API orchestration", "Third-party integrations", "REST API design", "Node.js", "Express.js", "Model serving behind APIs"] },
+  { icon: "AGT", title: "AI agents & automation", items: ["AI agents (n8n AI Agent)", "Agent memory", "Structured output parsing", "Tool routing", "n8n workflow automation", "Webhooks", "API orchestration"] },
+  { icon: "API", title: "APIs & backend", items: ["REST API design", "Node.js", "Express.js", "Model serving behind APIs", "MongoDB CRUD", "JSON"] },
   { icon: "ML", title: "Machine learning", items: ["Supervised learning", "Classification", "Logistic Regression", "Random Forest", "Clustering (K-Means, DBSCAN)", "Class imbalance handling", "Model evaluation", "ROC AUC, precision, recall, F1", "Explainable AI (SHAP)"] },
   { icon: "DL", title: "Deep learning & computer vision", items: ["TensorFlow", "Keras", "CNNs", "Transfer learning", "Fine-tuning", "MobileNetV2", "Image preprocessing", "Data augmentation"] },
   { icon: "DS", title: "Data science", items: ["Python", "Pandas", "NumPy", "scikit-learn", "Feature engineering", "One-hot & label encoding", "Feature scaling", "Matplotlib", "Seaborn", "Jupyter", "Google Colab"] },
   { icon: "OPS", title: "Deployment & MLOps basics", items: ["Streamlit", "Streamlit Community Cloud", "Model serialization (joblib, .keras)", "REST APIs", "Git", "GitHub", "Virtual environments"] },
   { icon: "SW", title: "Full-stack engineering", items: ["Python", "JavaScript", "React", "MongoDB (MERN)", "JWT authentication", "React Native", "Flutter", "Firebase", "Tailwind CSS", "Vercel"] },
-  { icon: "NXT", title: "Currently learning", items: ["RAG pipelines", "Embeddings", "Vector databases", "AI agents", "FastAPI"] },
+  { icon: "NXT", title: "Currently learning", items: ["RAG pipelines", "Embeddings", "Vector databases", "FastAPI"] },
 ];
 
-const ROLES = ["LLM-powered apps", "AI automation workflows", "full-stack ML products", "computer vision models", "explainable AI"];
+const ROLES = ["LLM-powered apps", "AI agents", "AI automation workflows", "full-stack ML products", "computer vision models", "explainable AI"];
 
 const LAND = [
   { name: "Forest", colors: ["#1f5c2e", "#2d7a3e", "#18492a"] },
@@ -152,7 +153,7 @@ const LAND = [
   // Stress level cycle
   const levels = document.querySelectorAll(".lv");
   let lvl = 1;
-  if (!reduce) setInterval(() => {
+  if (!reduce && levels.length) setInterval(() => {
     levels.forEach((l) => l.classList.remove("on"));
     lvl = (lvl + 1) % levels.length;
     levels[lvl].classList.add("on");
