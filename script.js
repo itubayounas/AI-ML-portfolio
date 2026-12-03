@@ -35,7 +35,15 @@ const LAND = [
   document.documentElement.classList.remove("no-js");
 
   // Year
-  document.getElementById("year").textContent = new Date().getFullYear();
+
+  // Logo scrolls back to the top (the sticky header can't be a scroll target)
+  document.querySelectorAll('a[href="#top"]').forEach((a) =>
+    a.addEventListener("click", (e) => {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+      history.replaceState(null, "", location.pathname + location.search);
+    })
+  );
 
   // Contact details
   const emailBtn = document.getElementById("emailBtn");
