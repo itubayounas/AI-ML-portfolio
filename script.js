@@ -63,6 +63,18 @@ const LAND = [
     menuBtn.setAttribute("aria-expanded", "false");
   }));
 
+  // Certificate lightbox
+  const lb = document.getElementById("lightbox");
+  const lbImg = document.getElementById("lbImg");
+  const closeLb = () => { lb.hidden = true; lbImg.src = ""; };
+  document.querySelectorAll(".cert").forEach((b) => b.addEventListener("click", () => {
+    lbImg.src = b.dataset.src; lbImg.alt = b.dataset.alt; lb.hidden = false;
+    document.getElementById("lbClose").focus();
+  }));
+  document.getElementById("lbClose").addEventListener("click", closeLb);
+  lb.addEventListener("click", (e) => { if (e.target === lb) closeLb(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !lb.hidden) closeLb(); });
+
   // Skills
   const esc = (s) => s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   document.getElementById("skillGrid").innerHTML = SKILLS.map((g) => `

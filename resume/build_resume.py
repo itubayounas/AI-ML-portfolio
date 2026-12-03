@@ -26,7 +26,7 @@ CONTACT = {
 
 SUMMARY = (
     "AI/ML engineer and BS Computer Science student who builds and deploys end-to-end machine "
-    "learning applications. Experienced in deep learning for computer vision (TensorFlow, Keras, "
+    "learning applications, with a completed AI & ML internship at Innoverse. Experienced in deep learning for computer vision (TensorFlow, Keras, "
     "CNNs, transfer learning), classical ML with scikit-learn, explainable AI with SHAP, and "
     "shipping models as live Streamlit and full-stack web apps. Reached about 91% test accuracy "
     "on EuroSAT satellite imagery and 0.81 ROC AUC with 0.77 recall on employee attrition prediction."
@@ -45,6 +45,19 @@ SKILLS = [
      "REST APIs, Git, GitHub, Virtual environments"),
     ("Software Engineering", "JavaScript, React, Node.js, Express, MongoDB (MERN), React Native, "
      "Flutter, Firebase, Tailwind CSS"),
+]
+
+EXPERIENCE = [
+    {
+        "role": "Artificial Intelligence & Machine Learning Intern",
+        "org": "Innoverse",
+        "dates": "Aug 2025 - Sep 2025 (6 weeks)",
+        "bullets": [
+            "Completed a 6-week AI and machine learning internship focused on real-world ML applications.",
+            "Applied data preprocessing, model training and evaluation techniques to practical problems, "
+            "recognised for strong analytical, technical and problem-solving skills.",
+        ],
+    },
 ]
 
 PROJECTS = [
@@ -120,7 +133,11 @@ EDUCATION = {
     "dates": "",  # e.g. "2022 - 2026"
 }
 
-TRAINING = ["MERN Stack Development Program (Cohort 9): Node.js and React.js"]
+TRAINING = [
+    "AI & Machine Learning Internship Certificate, Innoverse (Sep 2025)",
+    "Artificial Intelligence & Machine Learning Course (4 weeks), Skillify (Sep 2025)",
+    "MERN Stack Development Program (Cohort 9): Node.js and React.js",
+]
 
 
 def contact_line():
@@ -184,6 +201,16 @@ def build_docx():
         p.add_run(label + ": ").bold = True
         p.add_run(items)
 
+    heading("Experience")
+    for ex in EXPERIENCE:
+        p = doc.add_paragraph()
+        p.paragraph_format.space_before = Pt(2)
+        p.paragraph_format.space_after = Pt(0)
+        p.add_run(ex["role"]).bold = True
+        p.add_run(" | " + ex["org"] + " | " + ex["dates"])
+        for b in ex["bullets"]:
+            bullet(b)
+
     heading("Projects")
     for pr in PROJECTS:
         p = doc.add_paragraph()
@@ -207,7 +234,7 @@ def build_docx():
         p.add_run(" | " + EDUCATION["dates"])
     para(EDUCATION["school"])
 
-    heading("Training")
+    heading("Certifications & Training")
     for t in TRAINING:
         bullet(t)
 
@@ -222,6 +249,11 @@ def build_html():
         f"<div class='pr'><p><b>{e(p['name'])}</b> | <i>{e(p['stack'])}</i></p>"
         f"<p class='lk'>{e(p['links'])}</p><ul>{''.join(f'<li>{e(b)}</li>' for b in p['bullets'])}</ul></div>"
         for p in PROJECTS
+    )
+    experience = "".join(
+        f"<div class='pr'><p><b>{e(x['role'])}</b> | {e(x['org'])} | {e(x['dates'])}</p>"
+        f"<ul>{''.join(f'<li>{e(b)}</li>' for b in x['bullets'])}</ul></div>"
+        for x in EXPERIENCE
     )
     other = "".join(f"<li>{e(o)}</li>" for o in OTHER)
     training = "".join(f"<li>{e(t)}</li>" for t in TRAINING)
@@ -243,10 +275,11 @@ li {{ margin-bottom: 1px; }}
 <h1>{e(NAME)}</h1><p class="t">{e(TITLE)}</p><p class="c">{e(contact_line())}</p>
 <h2>Professional Summary</h2><p>{e(SUMMARY)}</p>
 <h2>Technical Skills</h2>{skills}
+<h2>Experience</h2>{experience}
 <h2>Projects</h2>{projects}
 <h2>Additional Software Projects</h2><ul>{other}</ul>
 <h2>Education</h2><p><b>{e(EDUCATION['degree'])}</b>{dates}</p><p>{e(EDUCATION['school'])}</p>
-<h2>Training</h2><ul>{training}</ul>
+<h2>Certifications &amp; Training</h2><ul>{training}</ul>
 </body></html>"""
     (OUT / "resume.html").write_text(page, encoding="utf-8")
 

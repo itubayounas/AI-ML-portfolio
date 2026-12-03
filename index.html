@@ -20,9 +20,10 @@
   <a class="brand" href="#top" aria-label="Back to top"><span class="logo">TY</span> Tuba Younas</a>
   <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
   <nav class="links" id="navLinks">
+    <a href="#experience">Experience</a>
     <a href="#projects">Projects</a>
     <a href="#skills">Skills</a>
-    <a href="#experience">Other work</a>
+    <a href="#software">Other work</a>
     <a href="#education">Education</a>
     <a href="#contact">Contact</a>
     <a class="btn small" href="resume/Tuba_Younas_Resume.pdf" target="_blank" rel="noopener">Resume</a>
@@ -62,6 +63,44 @@
       <div class="stat"><b data-count="90.8" data-dec="1" data-suffix="%">90.8%</b><span>EuroSAT test accuracy</span></div>
       <div class="stat"><b data-count="0.81" data-dec="2">0.81</b><span>ROC AUC, attrition model</span></div>
       <div class="stat"><b data-count="0.77" data-dec="2">0.77</b><span>Recall on employees who leave</span></div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="band alt" id="experience">
+    <div class="wrap">
+      <h2 class="reveal">Experience &amp; certifications</h2>
+      <p class="section-lead reveal">Hands-on AI/ML training alongside my degree. Click a certificate to view it full size.</p>
+      <div class="exp-grid">
+        <article class="exp reveal">
+          <button class="cert" data-src="certificates/innoverse-ai-ml-internship.webp" data-alt="Innoverse AI and Machine Learning internship certificate for Tuba Younas" aria-label="View Innoverse internship certificate">
+            <img src="certificates/innoverse-ai-ml-internship.webp" alt="Innoverse AI and Machine Learning internship certificate" loading="lazy">
+          </button>
+          <div class="exp-body">
+            <p class="tag">Internship · 6 weeks · Completed Sep 2025</p>
+            <h3>Artificial Intelligence &amp; Machine Learning Intern</h3>
+            <p class="org">Innoverse</p>
+            <p>Completed a 6-week AI &amp; ML internship working on real-world machine learning applications, recognised for strong analytical, technical and problem-solving skills.</p>
+          </div>
+        </article>
+        <article class="exp reveal">
+          <button class="cert" data-src="certificates/skillify-ai-ml-course.webp" data-alt="Skillify AI and Machine Learning course certificate for Tuba Younas" aria-label="View Skillify course certificate">
+            <img src="certificates/skillify-ai-ml-course.webp" alt="Skillify AI and Machine Learning course certificate" loading="lazy">
+          </button>
+          <div class="exp-body">
+            <p class="tag">Course · 4 weeks · Aug–Sep 2025</p>
+            <h3>Artificial Intelligence &amp; Machine Learning Course</h3>
+            <p class="org">Skillify (Buraaq Association)</p>
+            <p>Completed a 4-week AI &amp; ML course, 24 Aug to 24 Sep 2025, covering core machine learning concepts and practice.</p>
+          </div>
+        </article>
+      </div>
+      <div class="timeline reveal">
+        <div class="t-item">
+          <b>MERN Stack Development Program, Cohort 9</b>
+          <span>Node.js and React.js training with graded assignments</span>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -199,7 +238,7 @@
   </section>
 
   <!-- OTHER WORK -->
-  <section class="band" id="experience">
+  <section class="band" id="software">
     <div class="wrap">
       <h2 class="reveal">Software engineering work</h2>
       <p class="section-lead reveal">Full-stack and mobile projects that taught me how to put a model behind a real product.</p>
@@ -207,12 +246,6 @@
         <article class="card reveal"><p class="tag">MERN</p><h4>MedVise</h4><p>Healthcare hub for doctor–patient appointments, with secure login, mental health tracking and an admin panel for verifying professionals.</p><a class="more" href="https://github.com/itubayounas/MedVise" target="_blank" rel="noopener">GitHub →</a></article>
         <article class="card reveal"><p class="tag">MERN</p><h4>NexusCore</h4><p>Inventory management with real-time stock tracking, an analytics dashboard, authentication and secure CRUD.</p><a class="more" href="https://github.com/itubayounas/NexusCore-" target="_blank" rel="noopener">GitHub →</a></article>
         <article class="card reveal"><p class="tag">Flutter · Firebase</p><h4>MessEase</h4><p>Mess management app built with Flutter and Firebase for students and hostel staff.</p><a class="more" href="https://github.com/itubayounas/MessEase" target="_blank" rel="noopener">GitHub →</a></article>
-      </div>
-      <div class="timeline reveal">
-        <div class="t-item">
-          <b>MERN Stack Program, Cohort 9</b>
-          <span>Node.js and React.js training with graded assignments</span>
-        </div>
       </div>
     </div>
   </section>
@@ -245,6 +278,11 @@
     </div>
   </section>
 </main>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Certificate" hidden>
+  <button class="lb-close" id="lbClose" aria-label="Close">×</button>
+  <img id="lbImg" src="" alt="">
+</div>
 
 <footer class="footer">
   <p>© <span id="year">2026</span> Tuba Younas · Built with HTML, CSS and JavaScript</p>
