@@ -134,9 +134,10 @@ const LAND = [
   const tiles = document.getElementById("tiles");
   const label = document.getElementById("tileLabel");
   const conf = document.getElementById("tileConf");
-  for (let k = 0; k < 48; k++) tiles.appendChild(document.createElement("i"));
+  if (tiles) for (let k = 0; k < 48; k++) tiles.appendChild(document.createElement("i"));
   let li = 0;
   const paint = () => {
+    if (!tiles) return;
     const land = LAND[li % LAND.length];
     tiles.querySelectorAll("i").forEach((t) => {
       t.style.background = land.colors[Math.floor(Math.random() * land.colors.length)];
@@ -146,7 +147,7 @@ const LAND = [
     li++;
   };
   paint();
-  if (!reduce) setInterval(paint, 3200);
+  if (!reduce && tiles) setInterval(paint, 3200);
 
   // Stress level cycle
   const levels = document.querySelectorAll(".lv");
